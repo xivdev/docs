@@ -73,6 +73,17 @@ A C# library containing community-maintained structs in the client, and Python s
 
 ## Tools
 
+### DalamudMCP
+
+|          |                                                |
+|----------|------------------------------------------------|
+| link     | <https://github.com/getsetmind/DalamudMCP>     |
+| language | C#                                             |
+
+A Windows-local MCP server and command-line bridge for Dalamud.
+It exposes live game state and explicitly enabled actions to MCP-compatible clients through standard input/output or authenticated loopback HTTP.
+Observation tools are enabled by default, while actions and unsafe integrations require explicit opt-in.
+
 ### SaintCoinach.Cmd
 
 |          |                                          |
